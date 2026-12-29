@@ -1,0 +1,10 @@
+VISUALART QUEST V50 - KEMASKINI
+
+1. Kredit pembangun dipaparkan: ABANG MUHAMMAD AZIEM BIN ABANG RAILEY | D20231106576.
+2. Galeri menggunakan imej rujukan daripada Wikimedia Commons dengan pautan sumber.
+3. Ruang Guru ditambah dalam halaman Galeri untuk menambah karya, kategori, URL imej dan URL sumber. Data tambahan disimpan pada pelayar/peranti yang digunakan.
+4. Penukaran mata: 10 XP = 5 syiling.
+5. Setiap kupon ganjaran memerlukan 5 syiling.
+6. Watak Peneroka dipaparkan semula bersama Ayu di halaman utama.
+
+Buka index.html menggunakan pelayar web. Sambungan internet diperlukan untuk memuatkan imej galeri dari Wikimedia Commons.

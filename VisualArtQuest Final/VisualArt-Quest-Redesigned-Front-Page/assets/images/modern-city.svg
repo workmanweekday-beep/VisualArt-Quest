@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#9bdcff"/><stop offset="1" stop-color="#f4f6ff"/></linearGradient>
+ <linearGradient id="hill" x2="0" y2="1"><stop stop-color="#9cda91"/><stop offset="1" stop-color="#48a978"/></linearGradient>
+ <linearGradient id="water" x2="0" y2="1"><stop stop-color="#7ed4e6"/><stop offset="1" stop-color="#318ab5"/></linearGradient>
+</defs>
+<rect width="900" height="560" fill="url(#sky)"/>
+<circle cx="735" cy="105" r="58" fill="#ffe28a"/>
+
+<path d="M0 420 H900 V560 H0Z" fill="#8fcf9b"/>
+<g stroke="#fff" stroke-width="5">
+ <rect x="70" y="185" width="135" height="235" rx="8" fill="#6c83c8"/>
+ <rect x="225" y="120" width="160" height="300" rx="8" fill="#f0a86e"/>
+ <rect x="405" y="210" width="120" height="210" rx="8" fill="#65b6c6"/>
+ <rect x="555" y="95" width="175" height="325" rx="8" fill="#7569b8"/>
+ <rect x="750" y="230" width="100" height="190" rx="8" fill="#edcc67"/>
+</g>
+<g fill="#fff1bb">
+ <path d="M95 215h25v30H95zm55 0h25v30h-25zM95 275h25v30H95zm55 0h25v30h-25z"/>
+ <path d="M255 155h30v35h-30zm65 0h30v35h-30zM255 225h30v35h-30zm65 0h30v35h-30z"/>
+ <path d="M585 135h32v38h-32zm70 0h32v38h-32zM585 205h32v38h-32zm70 0h32v38h-32z"/>
+</g>
+
+</svg>
